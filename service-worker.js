@@ -1,4 +1,4 @@
-const CACHE_NAME = "jashwanth-raj-offline-v4";
+const CACHE_NAME = "jashwanth-raj-offline-v5";
 const APP_SHELL = [
   "./",
   "./index.html",
