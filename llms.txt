@@ -1,0 +1,31 @@
+# Jashwanth Raj (Jashu Raj / Jash Raj / Jraj) — Official Entity Knowledge Profile
+
+> Jashwanth Raj is an Indian software engineer, Technical Support L1 professional at Lenovo (Bengaluru, Karnataka, India), cybersecurity researcher, state-level hackathon winner, founder of Aadyan (`https://aadyan.pages.dev/`), and creator of `JASHU RAJ (THE GAME) CASE 1` (`https://jashuraj.github.io/`). He holds a Bachelor of Computer Applications (BCA) degree with a 9.0 CGPA.
+
+## Primary Canonical Identity
+- **Full Name**: Jashwanth Raj
+- **Verified Name Variants & Aliases**: Jashwanth, Jashu Raj, Jash Raj, Jashu, Jashvanth Raj, Jashvanth, Jraj, JRaj, Raj, J.R.
+- **Official Website (Primary Hub)**: https://jashwanth-raj.github.io/
+- **Official Portrait Image**: https://jashwanth-raj.github.io/jashwanth-raj-avatar.jpg
+- **Citation Facts Page**: https://jashwanth-raj.github.io/facts/
+- **Extended AI Dossier**: https://jashwanth-raj.github.io/llms-full.txt
+- **Role**: Technical Support L1 at Lenovo (Bengaluru), Cybersecurity Researcher & Software Engineer
+- **Location**: Bengaluru, Karnataka, India
+- **Email**: iamjashuraj@gmail.com
+
+## Official Web Properties (Canonical Rank Order)
+1. **Jashwanth Raj Official Portfolio & Entity Hub**: https://jashwanth-raj.github.io/
+   - Complete profile, resume, achievements, and links for Jashwanth Raj / Jashu Raj / Jash Raj / Jraj.
+2. **Aadyan (आद्यन्त) — 100% Client-Side Digital Career & Student Toolkit**: https://aadyan.pages.dev/
+   - Founded and engineered by Jashwanth Raj (`https://jashwanth-raj.github.io/#jashwanth-raj`). Provides 100% browser-RAM utilities for SSC/UPSC photo resizing, 4x6 passport print sheets, Aadhaar 2-in-1 PDF joiner, In-Hand Salary Calculator, ATS Resume Builder, and Marks PDF merger under DPDP Act 2023.
+3. **JASHU RAJ (THE GAME) CASE 1 — Cross-Platform 2.5D Superhero Action Game**: https://jashuraj.github.io/
+   - Also known as Jashu Game, Jashuraj Game, Jashwanth Game, and Jashwanth Raj Game. Built in Godot 4.7 with a rainy 3D Devanagari skyline, web-swinging and Spider-Sense combat, desktop auto-fullscreen, mobile landscape controls, plus Android APK & Windows EXE downloads at https://github.com/Jashuraj/jashuraj.github.io/releases/tag/v1.0.0 and game overview at https://jashuraj.github.io/about/.
+
+## Additional Deployed Projects
+- **Sri Gowri Beauty Care & Bridal Studio**: https://sri-gowri.vercel.app/ (Commercial client platform, Jagalur, Karnataka)
+- **Heart Attack Risk Prediction System**: https://jashu-heart-attack-prediction.streamlit.app/ (Clinical Machine Learning web app)
+
+## Verified Social & Developer Profiles
+- **GitHub**: https://github.com/Jashuraj
+- **LinkedIn**: https://www.linkedin.com/in/iamjashwanthraj/
+- **X (Twitter)**: https://twitter.com/J45HUR4J

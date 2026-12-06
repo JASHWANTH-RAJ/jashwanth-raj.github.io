@@ -1,11 +1,15 @@
-const CACHE_NAME = "jashwanth-raj-offline-v6";
+const CACHE_NAME = "jashwanth-raj-offline-v7";
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./favicon.ico",
+  "./jashwanth-raj-avatar.jpg",
   "./manifest.json",
   "./jashwanth-raj-jashu-raj-jraj-logo.svg",
   "./robots.txt",
   "./sitemap.xml",
+  "./llms.txt",
+  "./llms-full.txt",
   "./facts/index.html"
 ];
 
